@@ -1,0 +1,2 @@
+def listar():
+    print("Hola")
